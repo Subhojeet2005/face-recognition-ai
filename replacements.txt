@@ -1,0 +1,3 @@
+echo Sourav Nandi==>Subhojeet > replacements.txt
+echo souravnandy034@gmail.com==>subhojeet210@gmail.com >> replacements.txt
+echo 156500107+NonduPro@users.noreply.github.com==>subhojeet210@gmail.com >> replacements.txt
